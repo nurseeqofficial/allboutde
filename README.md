@@ -1,2 +1,5 @@
 # allboutde
-Using this DevOps CI/CD pipeline to automatically deploy your site (e.g., allboutde.com) hosted on Hostinger every time you push code.
+Using this DevOps CI/CD pipeline to automatically deploy allboutde.com hosted on VPS every time we push code.
+Authors.
+Moin
+Rashmita
